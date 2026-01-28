@@ -1,0 +1,172 @@
+/* إعدادات عامة */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #0c122c;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  /* صورة الخلفية السفلية إذا توفرت لديك */
+  /* background-image: url('bg-desktop.png'); */
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: bottom;
+  background-image: url(bg-desktop.png);
+}
+
+.container {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.card {
+  background-color: #1d2c4e;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --- البطاقة اليسرى --- */
+.left-card {
+  width: 250px;
+  border-top-right-radius: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* تنسيق الشعار */
+.logo img {
+  height: 40px; /* التحكم بحجم الشعار */
+  display: block;
+}
+
+.icons-container {
+  display: flex;
+  gap: 15px;
+}
+
+/* الصندوق الأسود المحيط بالأيقونة */
+.icon-box {
+  background-color: #0c122c;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center; /* توسيط الصورة أفقياً */
+  align-items: center;     /* توسيط الصورة عمودياً */
+  transition: transform 0.2s; /* تأثير حركي بسيط */
+  cursor: pointer;
+}
+
+.icon-box:hover {
+  transform: scale(1.1); /* تكبير بسيط عند تمرير الماوس */
+}
+
+/* تنسيق الصورة داخل الصندوق */
+.icon-box img {
+  width: 24px; /* حجم الأيقونة داخل الصندوق */
+  height: 24px;
+}
+
+/* --- البطاقة اليمنى --- */
+.right-card {
+  width: 500px;
+  position: relative;
+}
+
+.storage-text {
+  margin-bottom: 20px;
+  color: #dddddd;
+}
+
+.progress-container {
+  background-color: #141d3f;
+  border-radius: 20px;
+  height: 20px;
+  width: 100%;
+  padding: 3px;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: linear-gradient(to right, #ffa399, #ff4d97);
+  width: 81.5%;
+  height: 100%;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.circle {
+  background-color: white;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 2px;
+}
+
+.storage-limits {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* الفقاعة البيضاء */
+.bubble {
+  background-color: white;
+  color: #000;
+  padding: 15px 25px;
+  border-radius: 10px 10px 0 10px;
+  position: absolute;
+  top: -50px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: float 3s ease-in-out infinite; /* حركة طفيفة */
+}
+
+/* المثلث الصغير */
+.bubble .triangle {
+  /* position: absolute; */
+  bottom: -20px;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 20px 20px 0;
+  border-color: transparent white transparent transparent;
+}
+
+.big-num {
+  font-size: 35px;
+  font-weight: 900;
+  color: #0c122c;
+}
+
+.gb-text {
+  font-size: 12px;
+  color: #888;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* حركة بسيطة للفقاعة (اختياري) */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0px); }
+}
